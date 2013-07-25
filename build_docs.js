@@ -6,5 +6,5 @@ console.log('Running:', command);
 var start = new Date();
 exec(command, function (error, output) {
   console.log(output);
-  console.log('completed in ', (new Date() - start) / 1000 + 's');
+  console.log('Completed in ', (new Date() - start) / 1000 + 's');
 });
